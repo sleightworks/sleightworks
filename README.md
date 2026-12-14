@@ -9,14 +9,14 @@
 
 - 番組表・録画予約・録画一覧・リモコン、外出先からの録画予約まで、1 つのアプリで
 - 動作を確認した機種: レコーダー BDZ-FBT2000・BDZ-FBT3000・BDZ-ET2200・BDZ-EW510・BDZ-ZW1900、ブラビア KDL-46W900A・XRJ-50X90J・KJ-55X9000E・KJ-43X83L、ホームシアター BDV-N1WL（リモコンの操作）（Sony の仕様に合わせているので、ほかの Sony の機種も動く見込みです）
-- いまは Google Play のクローズドテスト中です。モニターに参加すると使えます
+- 近日中に Google Play で公開する準備を進めています（モニターの募集は終了しました）
 
 | | |
 |---|---|
 | サイト（使い方・よくある質問） | https://sleightworks.github.io/homerec/ |
 | 対応機種 | https://sleightworks.github.io/homerec/devices.html |
 | 更新履歴 | https://sleightworks.github.io/homerec/changes.html |
-| モニター募集 | https://sleightworks.github.io/homerec/tester.html |
+| モニター募集（終了） | https://sleightworks.github.io/homerec/tester.html |
 | 作った話（note） | https://note.com/sleightworks |
 | X | https://x.com/sleightworks |
 
