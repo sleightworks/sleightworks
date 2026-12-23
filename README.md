@@ -4,12 +4,12 @@
 
 ## HomeRec（ホームレック）
 
-家の **Sony の BD レコーダー** と **ブラビア** を、スマホ・タブレットから操作するアプリです（いまは Android 版。iPhone 版も開発の準備中）。
+家の **Sony の BD レコーダー** と **ブラビア** を、スマホ・タブレットから操作するアプリです（いまは Android 版。iPhone・iPad 版も公開の準備中）。
 2027 年 3 月 30 日に終わる「Video & TV SideView」の代わりとして作っています。
 
 - 番組表・録画予約・録画一覧・リモコン、外出先からの録画予約まで、1 つのアプリで
-- 動作を確認した機種: レコーダー BDZ-FBT2000・BDZ-FBT3000・BDZ-ET2200・BDZ-EW510・BDZ-ZW1900、ブラビア KDL-46W900A・XRJ-50X90J・KJ-55X9000E・KJ-43X83L、ホームシアター BDV-N1WL（リモコンの操作）（対象の目安は、Video & TV SideView のサービス終了の時点で SideView と連携できた機種。レコーダーは 2012 年 11 月以降の発売）
-- 近日中に Google Play で公開する準備を進めています（モニターの募集は終了しました）
+- 動作を確認した機種: レコーダー BDZ-FBT2000・BDZ-FBT3000・BDZ-ET2200・BDZ-EW510・BDZ-ZW1900・BDZ-FBT4200・BDZ-FBW1100・BDZ-ZW1800・BDZ-ZW1000・BDZ-EW1100、ブラビア KDL-46W900A・XRJ-50X90J・KJ-55X9000E・KJ-43X83L・XRJ-65X90J・XRJ-50X90K・KJ-43X85K、ホームシアター BDV-N1WL（リモコンの操作）（対象の目安は、Video & TV SideView のサービス終了の時点で SideView と連携できた機種。レコーダーは 2012 年 11 月以降の発売）
+- Android 版は [Google Play](https://play.google.com/store/apps/details?id=dev.sleightworks.homerec) で公開しています（モニターの募集は終了しました）
 
 | | |
 |---|---|
